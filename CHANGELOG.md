@@ -3,6 +3,11 @@
 All notable changes to this project are listed here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+- README rewritten: explains the goal (a clean, minimal 2048), how to play, the Python prototype and the Android app, and how to build, test and install.
+
 ## [0.1.1] - 2026-10-28
 
 ### Added
